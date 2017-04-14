@@ -1,4 +1,7 @@
-If you want to help our cause you can give us a hand with translations. Right now we have English and Russian languages. 
+If you want to help our cause you can give us a hand with translations. Right now we have:
+ * English [EN](https://docs.google.com/spreadsheets/d/1zG5i4qeDlTjKEyPvECEGpMwPtMDGnW59F6ZYh3jCjYo)
+ * Russian [RU](https://docs.google.com/spreadsheets/d/1p2DL-kryrWw559VsveKXn4cO7M2EAJGegspzSxfCeEE)
+ * Spanish [ES](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
 
 Here's how you can help up translate the app:
 
@@ -15,3 +18,5 @@ Here's how you can help up translate the app:
 4. Sometimes there are more than one person who wants to translate into particular language. In this scenario we will coordinate you via **translations@davidvolkov.tech**
 
 5. Once the translation is done, contact us once again on **translations@davidvolkov.tech**
+
+When the job is done please leave us your Name or Nickname and link on some sort of social media so we can put you in the "About" section of the app.
