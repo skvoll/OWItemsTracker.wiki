@@ -8,9 +8,9 @@ Here's how you can help up translate the app:
 
 3. When you have decided which part to translate you will be given a google doc link with all the sprays/skins/voiceline/interface elements. This doc file consist of 3 columns: INFORMATION, TRANSLATION and KEY. 
 
-INFORMATION - This column describes which text to translate in case it's necessary.
-TRANSLATION - The text in this column you want to translate to your language. (THIS ONE YOU SHOULD TRANSLATE)
-KEY - That's the name of the items in code, so you don't want to change anything of that. 
+* INFORMATION - This column describes which text to translate in case it's necessary.
+* TRANSLATION - The text in this column you want to translate to your language. (THIS ONE YOU SHOULD TRANSLATE)
+* KEY - That's the name of the items in code, so you don't want to change anything of that. 
 
 4. Sometimes there are more than one person who wants to translate into particular language. In this scenario we will coordinate you via **translations@davidvolkov.tech**
 
