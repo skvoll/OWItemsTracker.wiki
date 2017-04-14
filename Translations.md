@@ -15,8 +15,8 @@ Here's how you can help up translate the app:
 * TRANSLATION - The text in this column you want to translate to your language. (THIS ONE YOU SHOULD TRANSLATE)
 * KEY - That's the name of the items in code, so you don't want to change anything of that. 
 
-4. Sometimes there are more than one person who wants to translate into particular language. In this scenario we will coordinate you via **translations@davidvolkov.tech**
+4. Sometimes there are more than one person who wants to translate into particular language. In this scenario we will coordinate you via **translations@davidvolkov.tech**.
 
-5. Once the translation is done, contact us once again on **translations@davidvolkov.tech**
+5. Once the translation is done, contact us once again on **translations@davidvolkov.tech**.
 
 When the job is done please leave us your Name or Nickname and link on some sort of social media so we can put you in the "About" section of the app.
