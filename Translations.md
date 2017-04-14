@@ -1,1 +1,17 @@
-Translations
+If you want to help our cause you can give us a hand with translations. Right now we have English and Russian languages. 
+
+Here's how you can help up translate the app:
+
+1. First of all, contact us on **translations@davidvolkov.tech**. Write down which language you would like to translate into.
+
+2. Decide which part of translation you would like to do, either translate the interface text or the names of skins, voice lines, sprays etc (or even both).
+
+3. When you have decided which part to translate you will be given a google doc link with all the sprays/skins/voiceline/interface elements. This doc file consist of 3 columns: INFORMATION, TRANSLATION and KEY. 
+
+INFORMATION - This column describes which text to translate in case it's necessary.
+TRANSLATION - The text in this column you want to translate to your language. (THIS ONE YOU SHOULD TRANSLATE)
+KEY - That's the name of the items in code, so you don't want to change anything of that. 
+
+4. Sometimes there are more than one person who wants to translate into particular language. In this scenario we will coordinate you via **translations@davidvolkov.tech**
+
+5. Once the translation is done, contact us once again on **translations@davidvolkov.tech**
