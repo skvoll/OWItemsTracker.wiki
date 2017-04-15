@@ -1,6 +1,6 @@
 If you want to help our cause you can give us a hand with translations. Right now we have:
- * [English - United States (en_US)](https://docs.google.com/spreadsheets/d/1zG5i4qeDlTjKEyPvECEGpMwPtMDGnW59F6ZYh3jCjYo)
- * [Russian (ru_RU)](https://docs.google.com/spreadsheets/d/1p2DL-kryrWw559VsveKXn4cO7M2EAJGegspzSxfCeEE)
+ * [English (en_US)](https://docs.google.com/spreadsheets/d/1zG5i4qeDlTjKEyPvECEGpMwPtMDGnW59F6ZYh3jCjYo)
+ * [Russian (ru_RU)](https://docs.google.com/spreadsheets/d/1Ywzyz0SbZTi7wQ9MD3Nu05-lu4XrEqZSEevfrx2rDDs/edit#gid=1885395346)
  * [Spanish (es_ES)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
 
 Here's how you can help up translate the app:
