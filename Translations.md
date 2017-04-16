@@ -4,7 +4,7 @@ If you want to help our cause you can give us a hand with translations. Right no
  * [Hungarian (hu_HU)](https://docs.google.com/spreadsheets/d/1QUi7IBhabw7uqk5jjHy--noapJKL_TYdxKUbEYcO5Nk) (interface only)
 
 In progress:
- * [Spanish (es_MX)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
+ * [Latin Spanish (es_MX)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
  * [Polish (pl_PL)](https://docs.google.com/spreadsheets/d/1IOxu_D3NE9U2P_EQTFVosP-jp1vhLqiPGQrK5D-OUm4/)
 
 Here's how you can help up translate the app:
