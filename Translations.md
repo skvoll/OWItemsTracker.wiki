@@ -1,7 +1,7 @@
 If you want to help our cause you can give us a hand with translations. Right now we have:
  * [English (en_US)](https://docs.google.com/spreadsheets/d/1zG5i4qeDlTjKEyPvECEGpMwPtMDGnW59F6ZYh3jCjYo)
  * [Russian (ru_RU)](https://docs.google.com/spreadsheets/d/1Ywzyz0SbZTi7wQ9MD3Nu05-lu4XrEqZSEevfrx2rDDs/edit#gid=1885395346)
- * [Spanish (es_ES)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
+ * [Spanish (es_AL)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
  * [Hungarian (hu_HU)](https://docs.google.com/spreadsheets/d/1QUi7IBhabw7uqk5jjHy--noapJKL_TYdxKUbEYcO5Nk) (interface only)
 
 Here's how you can help up translate the app:
@@ -10,13 +10,13 @@ Here's how you can help up translate the app:
 
 2. Decide which part of translation you would like to do, either translate the interface text or the names of skins, voice lines, sprays etc (or even both).
 
-3. When you have decided which part to translate you will be given a google doc link with all the sprays/skins/voiceline/interface elements. This doc file consist of 3 columns: INFORMATION, TRANSLATION and KEY. 
+3. When you have decided which part to translate you will be given a google doc link with all the sprays/skins/voice lines/interface elements. This doc file consists of 3 columns: INFORMATION, TRANSLATION, and KEY. 
 
 * INFORMATION - This column describes which text to translate in case it's necessary.
 * TRANSLATION - The text in this column you want to translate to your language. (THIS ONE YOU SHOULD TRANSLATE)
 * KEY - That's the name of the items in code, so you don't want to change anything of that. 
 
-4. Sometimes there are more than one person who wants to translate into particular language. In this scenario we will coordinate you via **translations@davidvolkov.tech**.
+4. Sometimes there is more than one person who wants to translate into particular language. In this scenario, we will coordinate you via **translations@davidvolkov.tech**.
 
 5. Once the translation is done, contact us once again on **translations@davidvolkov.tech**.
 
