@@ -5,8 +5,9 @@ If you want to help our cause you can give us a hand with translations. Right no
 
 In progress:
  * [Español (AL) (es_MX)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
- * [Polski (pl_PL)](https://docs.google.com/spreadsheets/d/1IOxu_D3NE9U2P_EQTFVosP-jp1vhLqiPGQrK5D-OUm4/)
+ * [Polski (pl_PL)](https://docs.google.com/spreadsheets/d/1IOxu_D3NE9U2P_EQTFVosP-jp1vhLqiPGQrK5D-OUm4)
  * [Italiano (it_IT)](https://docs.google.com/spreadsheets/d/1cKhfqSptBAiye1H5y0oKblATcyQanxjuAc36R4xECPA)
+ * [Portugal (pt_BR)](https://docs.google.com/spreadsheets/d/1blNkm1EW77VuSwazqEf9YIukCYk166O209t_VdBQa7M)
 
 Here's how you can help up translate the app:
 
