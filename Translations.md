@@ -8,7 +8,7 @@ If you want to help our cause you can give us a hand with translations. Right no
 In progress:
  * [Español (AL) (es_MX)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
  * [Italiano (it_IT)](https://docs.google.com/spreadsheets/d/1cKhfqSptBAiye1H5y0oKblATcyQanxjuAc36R4xECPA)
- * [Italiano (it_IT)](https://docs.google.com/spreadsheets/d/1cKhfqSptBAiye1H5y0oKblATcyQanxjuAc36R4xECPA)
+ * [Italiano (it_IT)](https://docs.google.com/spreadsheets/d/14UZJZPd7RxkQzlftgpLAF7EgtiFqkXild7h9-ehpK2E)
 
 Here's how you can help up translate the app:
 
