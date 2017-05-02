@@ -1,14 +1,14 @@
 If you want to help our cause you can give us a hand with translations. Right now we have:
  * [English (en_US)](https://docs.google.com/spreadsheets/d/1zG5i4qeDlTjKEyPvECEGpMwPtMDGnW59F6ZYh3jCjYo)
- * [Polski (pl_PL)](https://docs.google.com/spreadsheets/d/1IOxu_D3NE9U2P_EQTFVosP-jp1vhLqiPGQrK5D-OUm4)
- * [Русский (ru_RU)](https://docs.google.com/spreadsheets/d/1Ywzyz0SbZTi7wQ9MD3Nu05-lu4XrEqZSEevfrx2rDDs)
+ * [Deutsch (de_DE)](https://docs.google.com/spreadsheets/d/14UZJZPd7RxkQzlftgpLAF7EgtiFqkXild7h9-ehpK2E)
  * [Español (AL) (es_MX)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
- * [Português (pt_BR)](https://docs.google.com/spreadsheets/d/1blNkm1EW77VuSwazqEf9YIukCYk166O209t_VdBQa7M)
  * [Magyar (hu_HU)](https://docs.google.com/spreadsheets/d/1QUi7IBhabw7uqk5jjHy--noapJKL_TYdxKUbEYcO5Nk) (interface only)
+ * [Polski (pl_PL)](https://docs.google.com/spreadsheets/d/1IOxu_D3NE9U2P_EQTFVosP-jp1vhLqiPGQrK5D-OUm4)
+ * [Português (pt_BR)](https://docs.google.com/spreadsheets/d/1blNkm1EW77VuSwazqEf9YIukCYk166O209t_VdBQa7M)
+ * [Русский (ru_RU)](https://docs.google.com/spreadsheets/d/1Ywzyz0SbZTi7wQ9MD3Nu05-lu4XrEqZSEevfrx2rDDs)
 
 In progress:
  * [Italiano (it_IT)](https://docs.google.com/spreadsheets/d/1cKhfqSptBAiye1H5y0oKblATcyQanxjuAc36R4xECPA)
- * [Deutsch (de_DE)](https://docs.google.com/spreadsheets/d/14UZJZPd7RxkQzlftgpLAF7EgtiFqkXild7h9-ehpK2E)
 
 Here's how you can help up translate the app:
 
