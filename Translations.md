@@ -1,6 +1,7 @@
 If you want to help our cause you can give us a hand with translations. Right now we have:
  * [English (en_US)](https://docs.google.com/spreadsheets/d/1zG5i4qeDlTjKEyPvECEGpMwPtMDGnW59F6ZYh3jCjYo)
  * [Deutsch (de_DE)](https://docs.google.com/spreadsheets/d/14UZJZPd7RxkQzlftgpLAF7EgtiFqkXild7h9-ehpK2E)
+ * [Español (es_ES)](https://docs.google.com/spreadsheets/d/1jjOHKjBDV4ezDgU7tsUafEOBLdqRZY5RQ3bRie8GIbw)
  * [Español (AL) (es_MX)](https://docs.google.com/spreadsheets/d/1UTRhrUOkBXxzkvpb5UTVK2yUnviQX8oK4TEE830RKtk)
  * [Magyar (hu_HU)](https://docs.google.com/spreadsheets/d/1QUi7IBhabw7uqk5jjHy--noapJKL_TYdxKUbEYcO5Nk) (interface only)
  * [Polski (pl_PL)](https://docs.google.com/spreadsheets/d/1IOxu_D3NE9U2P_EQTFVosP-jp1vhLqiPGQrK5D-OUm4)
